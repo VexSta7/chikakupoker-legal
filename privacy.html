@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>プライバシーポリシー | ちかくポーカーチップ</title>
+  <style>
+    :root {
+      --bg: #0c1713;
+      --surface: #13211c;
+      --text: #eef3f0;
+      --muted: #a3b3ac;
+      --accent: #deb85c;
+      --border: rgba(255, 255, 255, 0.12);
+    }
+    @media (prefers-color-scheme: light) {
+      :root {
+        --bg: #f6f8f7;
+        --surface: #ffffff;
+        --text: #18231e;
+        --muted: #55665e;
+        --accent: #9a7420;
+        --border: rgba(0, 0, 0, 0.10);
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Noto Sans JP", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.8;
+      font-size: 15px;
+      padding: 24px 16px 64px;
+    }
+    main {
+      max-width: 820px;
+      margin: 0 auto;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 32px 24px;
+    }
+    h1 {
+      margin: 0 0 8px;
+      font-size: 24px;
+      letter-spacing: 0.02em;
+    }
+    .meta {
+      color: var(--muted);
+      font-size: 13px;
+      margin-bottom: 28px;
+      padding-bottom: 16px;
+      border-bottom: 1px solid var(--border);
+    }
+    h2 {
+      font-size: 17px;
+      margin: 28px 0 10px;
+      color: var(--accent);
+      border-left: 3px solid var(--accent);
+      padding-left: 10px;
+    }
+    p { margin: 0 0 12px; }
+    ol, ul { margin: 0 0 14px; padding-left: 22px; }
+    li { margin-bottom: 6px; }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 14px 0 18px;
+      font-size: 13.5px;
+    }
+    th, td {
+      border: 1px solid var(--border);
+      padding: 10px 12px;
+      text-align: left;
+      vertical-align: top;
+    }
+    th {
+      background: rgba(222, 184, 92, 0.12);
+      color: var(--accent);
+      font-weight: 700;
+      width: 24%;
+    }
+    .notice {
+      background: rgba(222, 184, 92, 0.10);
+      border: 1px solid rgba(222, 184, 92, 0.35);
+      border-radius: 10px;
+      padding: 14px 16px;
+      margin: 16px 0;
+      font-size: 14px;
+    }
+    footer {
+      margin-top: 36px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 13px;
+    }
+    a { color: var(--accent); word-break: break-all; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>プライバシーポリシー</h1>
+    <div class="meta">
+      対象アプリ：ちかくポーカーチップ（表示名：ちかくポーカー）<br>
+      制定日：2026年12月26日　／　最終改定日：2026年12月26日
+    </div>
+
+    <p>本アプリの提供者（以下「運営者」といいます。）は、アプリケーション「ちかくポーカーチップ（表示名：ちかくポーカー）」（以下「本アプリ」といいます。）における利用者情報および個人情報の取扱いについて、個人情報の保護に関する法律（以下「個人情報保護法」といいます。）、電気通信事業法その他の関係法令、およびApple Inc.ならびにGoogle LLCの各種ポリシーを遵守し、以下のとおりプライバシーポリシー（以下「本ポリシー」といいます。）を定めます。</p>
+
+    <h2>1. 基本方針（サーバーレス設計）</h2>
+    <div class="notice">
+      本アプリはユーザー登録・ログインを必要とせず、運営者が管理する独自サーバーへユーザーのゲームデータや個人情報を送信・保存することはありません。
+    </div>
+
+    <h2>2. 端末内に保存される情報およびローカル通信</h2>
+    <p>本アプリは、アプリ機能の提供に必要な範囲で以下の情報をユーザー端末内（<code>UserDefaults</code>）にのみ保存します。</p>
+    <ul>
+      <li><strong>プレイヤー表示名</strong>：卓上での識別表示のためにユーザーが任意に設定するニックネーム</li>
+      <li><strong>端末内ランダム識別子（UUID）</strong>：複数端末での再接続時に同一プレイヤーを識別するためのアプリ内生成ID（端末固有のハードウェアIDではありません）</li>
+      <li><strong>卓の自動保存データ</strong>：チップ残高、席順、ブラインド設定、ハンド進行状況等</li>
+    </ul>
+    <p>複数端末でのローカル対戦（P2P）を行う場合、Apple社のMultipeerConnectivityフレームワークを使用し、同一ローカルネットワーク（Wi-Fi / Bluetooth）内の近接端末間でのみ、暗号化された通信によりプレイヤー表示名・チップ情報・アクション情報を直接送受信します。これらの情報が運営者または第三者のサーバーへ送信されることはありません。</p>
+
+    <h2>3. 広告配信および外部送信規律に基づく公表事項（Google AdMob）</h2>
+    <p>本アプリは、無料でのサービス提供を継続するため、第三者広告配信サービスとしてGoogle LLCが提供する<strong>Google AdMob</strong>を利用しています（または今後のアップデートにより導入します）。電気通信事業法第27条の12（外部送信規律）および個人情報保護法に基づき、広告SDKを通じて外部へ送信される利用者情報の内容、送信先、および利用目的を以下のとおり公表します。</p>
+
+    <table>
+      <tr>
+        <th>送信先事業者</th>
+        <td>Google LLC（サービス名：Google AdMob）<br>所在地：アメリカ合衆国カリフォルニア州</td>
+      </tr>
+      <tr>
+        <th>送信される利用者情報</th>
+        <td>
+          <ul>
+            <li>広告識別子（IDFA：ユーザーがiOSのトラッキング許可を行った場合のみ）</li>
+            <li>ベンダー識別子（IDFV）</li>
+            <li>IPアドレスおよびIPアドレスから推定されるおおよその位置情報（国・地域レベル）</li>
+            <li>端末情報（機種、OSバージョン、画面サイズ、言語設定等）</li>
+            <li>広告の表示回数、クリック、その他のインタラクション履歴</li>
+            <li>アプリの起動状況、クラッシュログ、パフォーマンス診断データ</li>
+          </ul>
+        </td>
+      </tr>
+      <tr>
+        <th>送信先での利用目的</th>
+        <td>
+          <ul>
+            <li>ユーザーの興味・関心に応じた広告（パーソナライズド広告）または非パーソナライズド広告の配信</li>
+            <li>広告の表示頻度制御（フリークエンシーキャップ）および広告効果測定</li>
+            <li>不正クリック・不正トラフィックの検知および防止</li>
+            <li>広告配信サービスの維持・改善</li>
+          </ul>
+        </td>
+      </tr>
+      <tr>
+        <th>送信先のプライバシーポリシーおよび関連情報</th>
+        <td>
+          Google プライバシーポリシー：<br>
+          <a href="https://policies.google.com/privacy?hl=ja" target="_blank" rel="noopener">https://policies.google.com/privacy?hl=ja</a><br>
+          Google AdMob ポリシーと制限：<br>
+          <a href="https://support.google.com/admob/answer/6128543?hl=en" target="_blank" rel="noopener">https://support.google.com/admob/answer/6128543?hl=en</a>
+        </td>
+      </tr>
+    </table>
+
+    <h2>4. トラッキングの許可・拒否（ATT）および広告設定</h2>
+    <ol>
+      <li>本アプリは、iOSのApp Tracking Transparency（ATT）フレームワークに基づき、広告識別子（IDFA）を用いたトラッキングを行う前にユーザーの明示的な許可を求めます。</li>
+      <li>ユーザーが「Appにトラッキングしないように要求」を選択した場合、IDFAは取得されず、文脈に基づく非パーソナライズド広告のみが配信されます。</li>
+      <li>トラッキング設定は、端末の「設定」＞「プライバシーとセキュリティ」＞「トラッキング」からいつでも変更することができます。</li>
+      <li>欧州経済領域（EEA）、英国、スイスその他同意管理が義務付けられる地域に所在するユーザーに対しては、Google User Messaging Platform（UMP）等を通じた同意取得・撤回機能を提供します。</li>
+    </ol>
+
+    <h2>5. お問い合わせ時に取得する情報</h2>
+    <p>ユーザーから運営者へメール等で直接お問い合わせいただいた場合、運営者は送信元のメールアドレスおよびお問い合わせ内容を取得します。これらの情報は、お問い合わせへの回答、不具合調査、および必要な連絡の目的にのみ利用し、法令に基づく場合を除き第三者へ提供しません。</p>
+
+    <h2>6. 第三者提供および外国にある第三者への情報提供</h2>
+    <ol>
+      <li>運営者は、法令に基づく場合（人の生命・身体・財産の保護のために必要がある場合、裁判所・警察等の公的機関から適法な照会を受けた場合等）を除き、取得した個人情報を本人の同意なく第三者へ提供しません。</li>
+      <li>第3項に記載のGoogle AdMobによる情報取得は、アメリカ合衆国カリフォルニア州に所在するGoogle LLCへの送信を伴います。アメリカ合衆国（連邦およびカリフォルニア州）における個人情報保護制度の概要については、個人情報保護委員会が公表する情報（<a href="https://www.ppc.go.jp/enforcement/infoprovision/laws/" target="_blank" rel="noopener">https://www.ppc.go.jp/enforcement/infoprovision/laws/</a>）をご参照ください。Google LLCはOECDプライバシーガイドライン8原則に対応する措置を講じています。</li>
+    </ol>
+
+    <h2>7. データの保存期間と削除方法</h2>
+    <ol>
+      <li>端末内に保存された自動保存データは、本アプリ内の「自動保存データを削除」ボタンの操作、または本アプリのアンインストールにより、ユーザー自身の操作でいつでも完全に削除できます。</li>
+      <li>お問い合わせにより運営者が取得した連絡先情報等は、対応完了後、紛争防止およびサポート履歴確認に必要な合理的期間を経過した後に遅滞なく消去します。</li>
+    </ol>
+
+    <h2>8. 子どものプライバシー</h2>
+    <p>運営者は、13歳未満の児童（居住国の法令により異なる最低年齢が定められている場合は当該年齢未満の児童）から意図的に個人情報を収集することはありません。保護者の方が、お子様が運営者へ個人情報を提供したことに気付かれた場合は、下記お問い合わせ窓口までご連絡ください。確認のうえ速やかに削除します。</p>
+
+    <h2>9. 安全管理措置</h2>
+    <p>運営者は、利用者情報の漏えい、滅失または毀損を防止するため、サーバーレス設計によるデータ保有の最小化、ローカルP2P通信の暗号化、およびお問い合わせ情報の厳重なアクセス管理その他必要かつ適切な安全管理措置を講じます。</p>
+
+    <h2>10. 保有個人データの開示・訂正・利用停止等の請求</h2>
+    <p>ユーザーは、運営者が保有する自己の個人情報（お問い合わせ情報等）について、個人情報保護法の定めに従い、開示、訂正、追加、削除、利用停止または消去を請求することができます。ご希望の場合は、下記お問い合わせ窓口までご連絡ください。本人確認のうえ、法令に従い速やかに対応します。</p>
+
+    <h2>11. 本ポリシーの変更</h2>
+    <p>運営者は、法令の改正、広告SDK・機能の追加変更等に応じて、本ポリシーを随時改定することがあります。重要な変更を行う場合は、本アプリ内または公式ウェブサイト上での掲示その他適切な方法により周知します。改定後の本ポリシーは、本ページに掲載された時点から効力を生じるものとします。</p>
+
+    <footer>
+      <strong>個人情報取扱事業者・お問い合わせ窓口</strong><br>
+      運営者名：Takumi Ito<br>
+      お問い合わせ：<a href="mailto:vexsta7@gmail.com">vexsta7@gmail.com</a><br>
+      関連文書：<a href="terms.html">利用規約</a>
+    </footer>
+  </main>
+</body>
+</html>
